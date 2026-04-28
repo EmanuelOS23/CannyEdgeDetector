@@ -20,7 +20,7 @@ def rgb2gray(rgb):
     return gray
 
 
-def load_data(dir_name='faces_images'):    
+def load_data(dir_name='images'):    
     '''
     Carrega imagens de um diretório e converte para escala de cinza
     '''

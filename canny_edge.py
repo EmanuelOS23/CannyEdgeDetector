@@ -1,5 +1,6 @@
 import numpy as np
 from scipy.ndimage import convolve  
+
 class cannyEdgeDetector:
     def __init__(self, imgs, sigma=1, kernel_size=5, weak_pixel=75, strong_pixel=255, lowthreshold=0.05, highthreshold=0.15):
         # Lista de imagens de entrada (em escala de cinza)
@@ -32,7 +33,6 @@ class cannyEdgeDetector:
 
         g = np.exp(-(x**2 + y**2) / (2.0 * sigma**2))
 
-        # 🔥 ESSENCIAL
         g = g / g.sum()
 
         return g

@@ -2,9 +2,7 @@ import matplotlib.pyplot as plt
 from utils import utils
 import canny_edge as ced
 
-# =========================
-# Função para plotar etapas
-# =========================
+
 def plot_stages(original, smoothed, gradient, nonmax, final):
     titles = [
         "Imagem Original",
@@ -28,9 +26,6 @@ def plot_stages(original, smoothed, gradient, nonmax, final):
     plt.show()
 
 
-# =========================
-# Programa principal
-# =========================
 def main():
     # Carrega imagens
     imgs = utils.load_data()
@@ -51,7 +46,7 @@ def main():
         # Executa algoritmo
         detector.detect()
 
-        # Pega cada etapa
+       
         original = img
         smoothed = detector.img_smoothed
         gradient = detector.gradientMat
